@@ -2,8 +2,6 @@
 
 Your year with Claude Code as a 16:9 story you can present on a big screen: project eras, a rhythm heatmap, the race between your projects, a Claude personality, a Claude Soulmate, team blend codes and share cards for Instagram, LinkedIn and X.
 
-Built on top of [claude-wrapped](https://github.com/nateherkai/claude-wrapped) by nateherkai. Unofficial, not affiliated with Anthropic, Spotify or YouTube.
-
 ![Cover slide](docs/cover.jpg)
 
 The screenshots below use made-up data for a sample user called Alex. Yours will show your own numbers.
